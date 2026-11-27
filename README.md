@@ -18,7 +18,7 @@
   <img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg">
 </p>
 
-<!-- screenshot: docs/screenshot.png -->
+![Starflix home page](docs/screenshot.png)
 
 ## Features
 
