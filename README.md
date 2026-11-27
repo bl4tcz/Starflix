@@ -60,7 +60,7 @@
 ### 2. Clone and install
 
 ```bash
-git clone https://github.com/eynort/Starflix.git
+git clone https://github.com/bl4tcz/Starflix.git
 cd Starflix
 npm install
 ```
@@ -122,7 +122,7 @@ Released under the [MIT License](LICENSE).
 
 ## Author
 
-**Bryant Caballero**: [dev.criollolabs.com](https://dev.criollolabs.com) · [GitHub](https://github.com/eynort)
+**Bryant Caballero**: [dev.criollolabs.com](https://dev.criollolabs.com) · [GitHub](https://github.com/bl4tcz)
 
 ---
 
